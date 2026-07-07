@@ -1,0 +1,19 @@
+{
+  "urls": {
+    "marketing": [
+      "https://example.com",
+      "https://www.wikipedia.org"
+    ],
+    "search": [
+      "https://www.google.com"
+    ]
+  },
+  "browsers": ["chromium", "firefox", "webkit", "safari"],
+  "outputDir": "output",
+  "fullPage": true,
+  "viewport": { "width": 1920, "height": 1080 },
+  "mobileViewport": { "width": 390, "height": 844 },
+  "mobile": false,
+  "timeoutMs": 120000,
+  "concurrency": 3
+}

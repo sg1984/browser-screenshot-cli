@@ -1,0 +1,27 @@
+{
+  "name": "browser-screenshot-cli",
+  "version": "1.0.0",
+  "description": "CLI tool that screenshots a list of URLs across Chromium, Firefox, WebKit (and optionally real Safari) for visual cross-browser QA.",
+  "main": "index.js",
+  "type": "commonjs",
+  "bin": {
+    "browser-screenshot-cli": "./index.js"
+  },
+  "scripts": {
+    "capture": "node index.js --config urls.json",
+    "capture:safari": "node capture-safari.js --config urls.json",
+    "postinstall": "playwright install"
+  },
+  "dependencies": {
+    "commander": "^12.1.0",
+    "js-yaml": "^4.1.0",
+    "playwright": "^1.47.0"
+  },
+  "optionalDependencies": {
+    "selenium-webdriver": "^4.24.0"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT"
+}

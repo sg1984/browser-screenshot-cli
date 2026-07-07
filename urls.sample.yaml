@@ -1,0 +1,36 @@
+# Same options as urls.json, just in YAML. Point --config at this file
+# to use it: node index.js --config urls.sample.yaml
+#
+# "urls" can also be a flat list instead of groups -- see urls.flat.sample.json.
+urls:
+  marketing:
+    - https://example.com
+    - https://www.wikipedia.org
+  search:
+    - https://www.google.com
+
+# "safari" is skipped automatically (with a warning) on non-macOS machines,
+# or if selenium-webdriver / safaridriver setup isn't in place. See README.
+browsers:
+  - chromium
+  - firefox
+  - webkit
+  - safari
+
+outputDir: output
+fullPage: true
+
+viewport:
+  width: 1920
+  height: 1080
+
+mobileViewport:
+  width: 390
+  height: 844
+
+mobile: false
+timeoutMs: 30000
+
+# How many URLs to capture at once (across groups). Safari is still
+# serialized behind the scenes regardless of this setting -- see README.
+concurrency: 3

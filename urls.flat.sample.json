@@ -1,0 +1,7 @@
+{
+  "urls": [
+    "https://example.com",
+    "https://www.wikipedia.org"
+  ],
+  "browsers": ["chromium", "firefox", "webkit"]
+}
